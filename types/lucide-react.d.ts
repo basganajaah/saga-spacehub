@@ -13,6 +13,7 @@ declare module "lucide-react" {
   export const BookOpen: LucideIcon;
   export const FileText: LucideIcon;
   export const FolderGit2: LucideIcon;
+  export const Eye: LucideIcon;
   export const Mail: LucideIcon;
   export const UserRound: LucideIcon;
 

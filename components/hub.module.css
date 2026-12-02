@@ -381,6 +381,18 @@
   gap: 8px;
 }
 
+.copyright {
+  margin-left: 8px;
+}
+
+.visitorCounter {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-width: max-content;
+  font-variant-numeric: tabular-nums;
+}
+
 .miniLink {
   display: inline-grid;
   place-items: center;
@@ -625,6 +637,14 @@
     align-items: center;
     justify-content: center;
     gap: 8px;
+  }
+
+  .copyright {
+    margin-left: 2px;
+  }
+
+  .visitorCounter {
+    gap: 3px;
   }
 
   .miniLink {

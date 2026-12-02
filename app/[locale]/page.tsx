@@ -10,6 +10,7 @@ import LocalTime from "@/components/LocalTime";
 import Tile from "@/components/Tile";
 import Typewriter from "@/components/Typewriter";
 import LanguageSwitch from "@/components/LanguageSwitch";
+import VisitorCounter from "@/components/VisitorCounter";
 import styles from "@/components/hub.module.css";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
@@ -105,7 +106,8 @@ export default async function Home({
                 <Icon name={l.icon} size={16} />
               </a>
             ))}
-            <span style={{ marginLeft: 8 }}>© {year}</span>
+            <span className={styles.copyright}>© {year}</span>
+            <VisitorCounter />
           </span>
         </footer>
       </div>
