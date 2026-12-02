@@ -12,8 +12,8 @@
   },
   "Links": {
     "about": {
-      "label": "My Portofolio",
-      "description": "A bit about me, my background, and what I do."
+      "label": "My Portofolio Website",
+      "description": "A bit about me, my background, and what I do in the form of website."
     },
     "github": {
       "label": "GitHub",
@@ -29,7 +29,7 @@
     },
     "resume": {
       "label": "Resume / CV",
-      "description": "My experience, skills, and background."
+      "description": "My experience, skills, and background in the form of resume / CV."
     },
     "contact": {
       "label": "Contact",

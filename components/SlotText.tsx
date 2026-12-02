@@ -7,15 +7,10 @@ const POOL = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
 type Props = {
   text: string;
-  /** Change this value to replay the slot animation (e.g. on hover). */
   trigger?: number;
   className?: string;
 };
 
-/**
- * Slot-machine style text: each character rolls through a short strip of
- * random letters and lands on the real one. Built on `motion` only.
- */
 export default function SlotText({ text, trigger = 0, className }: Props) {
   const reduce = useReducedMotion();
 
@@ -49,8 +44,6 @@ export default function SlotText({ text, trigger = 0, className }: Props) {
             verticalAlign: "top",
           }}
         >
-          {/* Invisible copy of the final character: it alone sets the box width,
-              so narrow letters don't inherit the width of wide filler letters. */}
           <span style={{ visibility: "hidden" }}>
             {strip[strip.length - 1] === " " ? " " : strip[strip.length - 1]}
           </span>

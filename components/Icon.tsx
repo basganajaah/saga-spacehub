@@ -3,8 +3,6 @@ import type { IconName } from "@/data/links";
 
 type Props = { name: IconName; size?: number };
 
-// Brand icons are inline SVG (simple-icons style paths) so the app does not
-// depend on lucide shipping brand glyphs in any given version.
 export default function Icon({ name, size = 22 }: Props) {
   const common = {
     width: size,

@@ -18,7 +18,6 @@ export interface HubLink {
   icon: IconName;
   tone: Tone;
   external: boolean;
-  /** Grid columns spanned on desktop (12-col grid) and mobile (2-col grid). */
   span: { desktop: number; mobile: number };
 }
 
@@ -47,7 +46,6 @@ export const profile = {
   email: "bandyagaadiansyah@gmail.com",
 };
 
-/** Main bento tiles. Desktop order = DOM order; spans must add up to 12 per row. */
 export const links: HubLink[] = [
   {
     id: "about",
@@ -111,7 +109,6 @@ export const links: HubLink[] = [
   },
 ];
 
-/** Small extra links shown in the footer. Add or remove freely. */
 export const extraLinks: MiniLink[] = [
   {
     id: "instagram",

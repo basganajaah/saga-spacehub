@@ -12,8 +12,8 @@
   },
   "Links": {
     "about": {
-      "label": "Portofolio Saya",
-      "description": "Sedikit tentang saya, latar belakang, dan perjalanan saya."
+      "label": "Website Portofolio Saya",
+      "description": "Sedikit tentang saya, latar belakang, dan perjalanan saya dalam bentuk website."
     },
     "github": {
       "label": "GitHub",
@@ -29,7 +29,7 @@
     },
     "resume": {
       "label": "Resume / CV",
-      "description": "Pengalaman, keahlian, dan latar belakang saya."
+      "description": "Pengalaman, keahlian, dan latar belakang saya dalam bentuk resume / CV."
     },
     "contact": {
       "label": "Kontak",
