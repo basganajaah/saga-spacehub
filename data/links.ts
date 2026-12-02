@@ -93,7 +93,7 @@ export const links: HubLink[] = [
     id: "resume",
     label: "Resume / CV",
     description: "Explore my professional experience.",
-    href: "https://drive.google.com/file/d/1N-V-NEyuWU1Gs_aWYxeRQ7zCuS7saRVb/view?usp=drive_link",
+    href: "https://drive.google.com/file/d/13XQw6jR9iPbeW45Hbb_9NmzWWWM4bcEY/view?usp=drive_link",
     icon: "file",
     tone: "slate",
     external: true,
